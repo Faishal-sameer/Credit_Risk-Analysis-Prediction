@@ -2,6 +2,7 @@
 Credit risk analysis for Nova Bank using Python &amp; SQL — identifying default patterns across 32.5K borrowers in USA, UK &amp; Canada.
 
 Credit Risk Analysis — Nova Bank
+
 📌 Project Overview
 This project presents an end-to-end credit risk analysis for Nova Bank, a financial institution offering personal, medical, education, and business loans across the USA, UK, and Canada. The goal was to identify borrower segments most likely to default, uncover the key factors driving loan non-repayment, and provide actionable recommendations to help the bank balance risk with accessibility.
 
